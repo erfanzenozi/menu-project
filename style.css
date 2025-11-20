@@ -1,0 +1,95 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    flex-direction: column;
+    background-color: #f7f7f7;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.menu{
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: black;
+    padding: 13px;
+}
+li{
+    list-style-type: none;
+}
+a{
+    text-decoration: none;
+    color: whitesmoke;
+
+}
+.menu ul{
+    display: flex;
+
+}
+.menu ul li{
+    padding: 21px;
+}
+main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: whitesmoke;
+    text-align: center;
+    
+}
+.container{
+    margin: 10vh;
+    width: 80%;
+    height: 70vh;
+    /* background-color: green; */
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.row{
+    width: 100%;
+    height: 50%;
+    /* background-color: red; */
+}
+.row_1{
+    display: flex;
+    flex-direction: row;
+    column-gap: 5px;
+}
+.child_left{
+    width: 50%;
+    height: 100%;
+    background-color: black;
+    padding: 16vh;
+}
+.child_right{
+    width: 50%;
+    height: 100%;
+    /* background-color: blue; */
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.rowchild{
+    width: 100%;
+    height: 50%;
+    /* background-color: black; */
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+}
+.box{
+    width: 50%;
+    height: 100%;
+    background-color: black;
+    padding: 6vh;
+}
+.row_2{
+    display: flex;
+    flex-direction: row;
+    column-gap: 5px;
+}
